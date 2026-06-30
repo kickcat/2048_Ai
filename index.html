@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>2048</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="game-page">
+      <header class="topbar">
+        <div>
+          <h1>2048</h1>
+          <p class="subtitle">Join the numbers and get to the 2048 tile!</p>
+        </div>
+        <button id="new-game-button" type="button">New Game</button>
+      </header>
+
+      <section class="scoreboard" aria-label="Scoreboard">
+        <div class="score-box">
+          <span class="score-label">Score</span>
+          <strong id="score">0</strong>
+        </div>
+        <div class="score-box">
+          <span class="score-label">Best</span>
+          <strong id="best-score">0</strong>
+        </div>
+      </section>
+
+      <section class="instructions" aria-label="How to play">
+        <p>
+          Use your <strong>arrow keys</strong> on desktop or
+          <strong>swipe</strong> on mobile to move tiles.
+        </p>
+      </section>
+
+      <section class="board-shell" aria-live="polite">
+        <div id="board" class="board" role="application" aria-label="2048 board">
+          <div class="board-grid" aria-hidden="true">
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+          </div>
+          <div id="tile-layer" class="tile-layer"></div>
+          <div id="overlay" class="overlay hidden">
+            <p id="overlay-message">Game Over!</p>
+            <button id="try-again-button" type="button">Try Again</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
