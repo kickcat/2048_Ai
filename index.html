@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#faf8ef" />
+  <title>2048</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <div class="title-row">
+        <h1 class="title">2048</h1>
+        <div class="scores">
+          <div class="score-box">
+            <span class="score-label">SCORE</span>
+            <span class="score-value" id="score">0</span>
+          </div>
+          <div class="score-box">
+            <span class="score-label">BEST</span>
+            <span class="score-value" id="best">0</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="intro-row">
+        <p class="intro">
+          Join the numbers and get to the <strong>2048 tile!</strong>
+        </p>
+        <button type="button" class="btn" id="new-game">New Game</button>
+      </div>
+    </header>
+
+    <div class="game-wrapper">
+      <div class="grid-background" id="grid-background" aria-hidden="true"></div>
+      <div class="tile-container" id="tile-container"></div>
+
+      <div class="game-message" id="game-message" hidden>
+        <p class="message-text" id="message-text"></p>
+        <div class="message-buttons">
+          <button type="button" class="btn" id="keep-going" hidden>Keep going</button>
+          <button type="button" class="btn" id="retry">Try again</button>
+        </div>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <p>
+        <strong>How to play:</strong> Use your <strong>arrow keys</strong> (or
+        <strong>swipe</strong> on touch devices) to move the tiles. Tiles with the
+        same number merge into one when they touch. Add them up to reach
+        <strong>2048!</strong>
+      </p>
+    </footer>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
